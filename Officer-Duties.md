@@ -1,4 +1,4 @@
-# President
+## President
 [https://github.umn.edu/USTEM/Officer-Resources/wiki/President](https://github.umn.edu/USTEM/Officer-Resources/wiki/President)
 
 ### Vice President
