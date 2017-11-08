@@ -1,4 +1,4 @@
-### Duties
+## Duties
 * advertising/promo
 * “email blasts”/newsletter
 * social media
