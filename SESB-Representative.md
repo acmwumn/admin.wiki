@@ -1,4 +1,4 @@
-### SESB Representative
+### Duties
 * represent ACM-W at SESB meetings, act as liaison
 * tell us what we need to know from the meeting
 * SESB meetings are every other week
