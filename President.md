@@ -7,7 +7,9 @@
 * Monitor and delegate primary tasks and projects to appropriate officers or committee heads
 * Probe members for potential officers and volunteers
 
-## Advice TLDR: Take care of officers. Delegate, but stay involved. Make all officers enable Slack notifications. CC your clubs Google Group for all emails. Update the group's wiki and Drive regularly. Set deadlines. Request status reports. Uphold transparency. Take care of your officers and members.
+## Advice
+
+TLDR: Take care of officers. Delegate, but stay involved. Make all officers enable Slack notifications. CC your clubs Google Group for all emails. Update the group's wiki and Drive regularly. Set deadlines. Request status reports. Uphold transparency. Take care of your officers and members.
 
 Take care of your officers. Ask them how they are doing, especially if they are struggling with a task. If you or your group can afford delicious snacks,
 
