@@ -1,4 +1,4 @@
-### Duties
+## Duties
 * maintain membership list - internally, and on GopherLink
 * we base membership on event attendance over the semester, so need some kind of system to aggregate event sign-ins.
 * make sure Secretary is tracking event attendance with sign-in sheet. Otherwise you won’t have info you need!!
