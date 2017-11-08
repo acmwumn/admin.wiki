@@ -1,4 +1,4 @@
-### Duties
+## Duties
 * meeting minutes
 * maintain/organize Google drive & documents
 * manage calendar (some overlap w/ Event Coordinator, but this isn’t only for events, also for important dates, etc)
