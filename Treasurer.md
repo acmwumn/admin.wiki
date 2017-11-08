@@ -1,4 +1,4 @@
-### Treasurer
+## Duties
 * manage finances & financial documents
 * make sure people are entering expenses into ledger!!! (get on people’s butts!)
 * have people submit receipts to you, itemize them for the event and add them to the ledger/financial docs
