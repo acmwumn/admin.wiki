@@ -1,4 +1,4 @@
-### Advertising and Social Media Chair
+### Duties
 * advertising/promo
 * “email blasts”/newsletter
 * social media
