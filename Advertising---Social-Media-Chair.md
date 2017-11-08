@@ -1,4 +1,4 @@
-### Advertising and Social Media Chair
+### Advertising + Social Media Chair
 * advertising/promo
 * “email blasts”/newsletter
 * social media
