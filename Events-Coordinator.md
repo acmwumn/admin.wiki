@@ -6,4 +6,4 @@
 * plan/outline events for the following year for budget purposes! (not fully plan.. just enough to submit a budget)
 
 ## Advice
-* contact Sherri Quick at quick002@umn.edu to set up room reservations
+* Physics and Nanotechnology (PAN) is a good building for events --- Contact Sherri Quick at quick002@umn.edu to set up room reservations.
