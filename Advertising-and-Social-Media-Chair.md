@@ -12,12 +12,15 @@ Make sure to gather this info and include these things on promotional materials 
 
 ## Event Promo Checklist
 * Facebook event creation
-* Share event on Computer Science FB groups
+* Share event on FB groups (Computer Science, WISE, etc.)
 * Z-link the Facebook event URL
 * Poster creation using z-link
-* Hang posters around Keller/CSE buildings
+* Hang posters around Keller/CSE buildings (REposter as needed!)
 * Email Blast
 * Undergraduate Mailer blurb
+* Add event to SESB calendar (include z-link)
+* Add event to GopherLink (include z-link)
+* Countinuously promote event leading up to the date - share it on our FB page, etc. 
 
 ## Promotional Materials
 ### Printable Materials
