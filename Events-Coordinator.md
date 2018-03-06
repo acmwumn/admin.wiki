@@ -6,4 +6,6 @@
 * plan/outline events for the following year for budget purposes! (not fully plan.. just enough to submit a budget)
 
 ## Advice
+* DO NOT WAIT to make room reservations - rooms in Keller get snatched up fast!
 * Physics and Nanotechnology (PAN) is a good building for events --- Contact Sherri Quick at quick002@umn.edu to set up room reservations.
+* Tate 101 is great for lecture-style events.
