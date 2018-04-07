@@ -15,6 +15,6 @@
 * Find new sources of funding
   * This includes finding new opportunities for our group, writing grant proposals
 * Communicate with Computer Science Department pertaining to financial matters
-  * ### Submit budget by May for following year to request funds
+  * **Submit budget by May for following year to request funds**
   * Ask any budget related questions
 * Submit financial portion of annual report (due to ACM) if needed (due July) 
