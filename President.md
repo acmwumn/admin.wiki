@@ -21,9 +21,9 @@ TLDR: **Take care of officers.** Delegate, but stay involved. Make all officers 
 
 **Get members involved.** Groups are much easier to maintain when more members volunteer become officers. It's a good idea to have a generic "Officer" position to help involve members who regularly volunteers, without scaring them away. Having too many volunteers or officers is rarely a problem.
 
-The Student Conflict Resolution Center [http://www.sos.umn.edu/](http://www.sos.umn.edu/) A great resource for training as well as maintaining healthy relationships among officers and members.
+[The Student Conflict Resolution Center](http://www.sos.umn.edu/) A great resource for training as well as maintaining healthy relationships among officers and members.
 
-Boynton [http://www.bhs.umn.edu/east-bank-clinic/mental-health-services.htm](http://www.bhs.umn.edu/east-bank-clinic/mental-health-services.htm) provides mental health resources
+[Boynton](http://www.bhs.umn.edu/east-bank-clinic/mental-health-services.htm) provides mental health resources
 API Training Shop Blog About
 
 (President duties referenced from [https://github.umn.edu/USTEM/Officer-Resources/wiki/President](https://github.umn.edu/USTEM/Officer-Resources/wiki/President))
