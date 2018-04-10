@@ -16,7 +16,7 @@
 
 [Event Committee Chair](https://github.com/acmwumn/admin/wiki/Event-Committee-Chair)
 
-[Event Committee Members](https://github.com/acmwumn/admin/wiki/Event-Comittee)
+[Event Committee Members](https://github.com/acmwumn/admin/wiki/Event-Committee)
 
 ## Marketing Committee
 
