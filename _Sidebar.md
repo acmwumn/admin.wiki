@@ -20,27 +20,27 @@
 
 ## [Marketing Committee](https://github.com/acmwumn/admin/wiki/Marketing-Committee-General)
 
-[Marketing Committee Chair]
+[Marketing Committee Chair](https://github.com/acmwumn/admin/wiki/Marketing-Committee-Chair)
 
-[Written Marketing]
+[Written Marketing](https://github.com/acmwumn/admin/wiki/Written-Marketing)
 
-[Graphics]
+[Graphics](https://github.com/acmwumn/admin/wiki/Graphics)
 
-[Webmaster]
+[Webmaster](https://github.com/acmwumn/admin/wiki/Webmaster)
 
-[Photographer]
+[Photographer](https://github.com/acmwumn/admin/wiki/Photographer)
 
-## [Recruitment Committee]
+## [Recruitment Committee](https://github.com/acmwumn/admin/wiki/Recruitment-Committee-General)
 
-[Recruitment Committee Chair]
+[Recruitment Committee Chair](https://github.com/acmwumn/admin/wiki/Recruitment-Committee-Chair)
 
-[Recruitment Committee Members]
+[Recruitment Committee Members](https://github.com/acmwumn/admin/wiki/Recruitment-Committee)
 
-## [Outreach & Communications Committee]
+## [Outreach & Communications Committee](https://github.com/acmwumn/admin/wiki/Outreach-Communications-General)
 
-[Outreach & Communications Committee Chair]
+[Outreach & Communications Committee Chair](https://github.com/acmwumn/admin/wiki/Outreach-Communications-Chair)
 
-[Corporate / Community Outreach]
+[Corporate / Community Outreach](https://github.com/acmwumn/admin/wiki/Outreach-Community-Outreach)
 
-[Student Group Outreach]
+[Student Group Outreach](https://github.com/acmwumn/admin/wiki/Student-Group-Outreach)
 
