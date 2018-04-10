@@ -36,7 +36,7 @@
 
 [Recruitment Committee Members](https://github.com/acmwumn/admin/wiki/Recruitment-Committee)
 
-## [Outreach & Communications Committee](https://github.com/acmwumn/admin/wiki/Outreach-Communications-General)
+## [Outreach & Communications Committee](https://github.com/acmwumn/admin/wiki/Outreach-Communications-Committee-General)
 
 [Outreach & Communications Committee Chair](https://github.com/acmwumn/admin/wiki/Outreach-Communications-Chair)
 
