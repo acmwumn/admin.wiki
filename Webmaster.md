@@ -1,4 +1,4 @@
-## Duties
+# Duties
 * Maintain website
   * Website is currently Drupal, so this isn't as technical as you would think ;)
 * Promote ACM-W through our website
