@@ -2,12 +2,12 @@
 
 * Conduct elections
 * Keep track of important administrative details / deadlines
- * Deadlines for SSF funding, grants, taxes, etc.
- * Upcoming event requirements
- * Group status
+ ** Deadlines for SSF funding, grants, taxes, etc.
+ ** Upcoming event requirements
+ ** Group status
 * Help out with other officers' duties, picking up the slack where it needs to be
 * Help hold officer elections
- * Train in new officers
+ ** Train in new officers
 
 
 ## Advice
