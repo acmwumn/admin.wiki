@@ -12,7 +12,7 @@
 
 # Committees
 
-## Event Committee
+## [Event Committee](https://github.com/acmwumn/admin/wiki/Event-Committee-General)
 
 [Event Committee Chair](https://github.com/acmwumn/admin/wiki/Event-Committee-Chair)
 
