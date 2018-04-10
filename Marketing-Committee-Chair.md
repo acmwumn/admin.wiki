@@ -1,3 +1,6 @@
-Key traits: creative, eye for design, good communicator, organized, self-starter
-oversees creating of all marketing materials, branding strategy (i.e. what is our “brand”? How do we get it across? etc), maintains cohesive branding across mediums, make sure shit gets done
-also includes overseeing hanging of posters, and similar marketing activities
+# Duties
+* Oversees creating of all marketing materials
+* Branding strategy (i.e. what is our “brand”? How do we get it across? etc)
+* Maintains cohesive branding across mediums, ensuring all committee members are completing assigned tasks
+* Overseeing hanging of posters and all related marketing activities
+
