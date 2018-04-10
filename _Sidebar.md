@@ -18,8 +18,29 @@
 
 [Event Committee Members](https://github.com/acmwumn/admin/wiki/Event-Committee)
 
-## Marketing Committee
+## [Marketing Committee](https://github.com/acmwumn/admin/wiki/Marketing-Committee-General)
 
-## Recruitment Committee
+[Marketing Committee Chair]
 
-## Outreach & Communications Committee
+[Written Marketing]
+
+[Graphics]
+
+[Webmaster]
+
+[Photographer]
+
+## [Recruitment Committee]
+
+[Recruitment Committee Chair]
+
+[Recruitment Committee Members]
+
+## [Outreach & Communications Committee]
+
+[Outreach & Communications Committee Chair]
+
+[Corporate / Community Outreach]
+
+[Student Group Outreach]
+
