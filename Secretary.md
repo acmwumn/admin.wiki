@@ -17,4 +17,5 @@
 ### Update our SUA officer listing on GopherLink? https://gopherlink.umn.edu/
 1. Sign in with your U of MN credentials: https://gopherlink.umn.edu/
 2. Go to our GopherLink page: https://gopherlink.umn.edu/organization/3161
-3. ... profit (todo)
+3. Click on the "Manage Organization" button
+4. Go to the "Roster" option on the left side menu and try not to ruin our organization with your newfound power ;)
